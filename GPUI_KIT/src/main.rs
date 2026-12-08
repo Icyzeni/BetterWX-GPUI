@@ -3,7 +3,7 @@
 //! 与 Python 版本一样，这里只做界面：所有补丁分析 / 写入 / 还原都委托给
 //! 原版 betterwx.exe 的非交互 CLI。本 crate 不修改任何微信文件。
 //!
-//! 原项目: https://github.com/zetaloop/BetterWX (v2.1.1)
+//! 原项目: https://github.com/zetaloop/BetterWX (v2.2.0)
 //! UI 套件: https://github.com/longbridge/gpui-kit (0.9.1)
 
 // 使用 Windows GUI 子系统，双击运行时不会弹出控制台窗口。
@@ -39,10 +39,11 @@ static FEATURES: &[FeatureDef] = &[
     FeatureDef { id: "login", name: "自动登录", desc: "启动时自动点击登录按钮；重复启动唤起已有窗口，防止顶号", modes: &[] },
     FeatureDef { id: "keep-login", name: "保留登录信息", desc: "登录失败时不清空登录信息，除非它真的失效", modes: &[] },
     FeatureDef { id: "revoke", name: "防撤回", desc: "拦截消息撤回，自己发出的消息仍可正常撤回", modes: &[] },
-    FeatureDef { id: "notify", name: "系统通知", desc: "把托盘消息改为系统通知", modes: &[("square", "方形头像"), ("circle", "圆形头像")] },
-    FeatureDef { id: "time-format", name: "时间格式", desc: "精确到秒，或始终显示完整日期时间", modes: &[("seconds", "精确到秒"), ("full", "完整时间")] },
+    FeatureDef { id: "notify", name: "系统通知", desc: "将托盘消息菜单改为接入系统通知，可选头像样式", modes: &[("square", "方形头像"), ("circle", "圆形头像")] },
+    FeatureDef { id: "time-format", name: "时间格式", desc: "可以精确到秒，也可以始终显示完整的日期时间", modes: &[("seconds", "精确到秒"), ("full", "完整时间")] },
     FeatureDef { id: "timestamps", name: "逐条显示时间", desc: "每条消息都显示时间戳", modes: &[] },
-    FeatureDef { id: "emoticon", name: "表情复制为图片", desc: "预览和复制动画表情", modes: &[] },
+    FeatureDef { id: "image-window", name: "弹窗打开图片", desc: "点击图片直接打开独立查看器", modes: &[] },
+    FeatureDef { id: "emoticon", name: "表情复制图片", desc: "预览和复制动画表情", modes: &[] },
     FeatureDef { id: "writable", name: "不要只读保存", desc: "保存文件时不要附加只读属性", modes: &[] },
     FeatureDef { id: "resources", name: "防止文件过期", desc: "更积极地自动下载和保留聊天资源", modes: &[] },
     FeatureDef { id: "browser", name: "使用系统浏览器", desc: "用系统默认浏览器打开网页", modes: &[] },
