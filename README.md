@@ -65,3 +65,5 @@ powershell -ExecutionPolicy Bypass -File scripts/build.ps1 -SkipDownload
 ├── .github/workflows/             # GitHub Actions 工作流
 └── .gitignore
 ```
+
+> 本项目由 **WorkBuddy + Hy4 flash** 制作。
