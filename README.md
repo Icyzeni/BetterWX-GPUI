@@ -1,5 +1,7 @@
 # BetterWX-GPUI
 
+> 本项目由 **WorkBuddy + Hy4 flash** 制作。
+
 微信增强工具 [BetterWX](https://github.com/zetaloop/BetterWX) 的图形界面。GUI 用 [gpui-kit](https://github.com/longbridge/gpui-kit) 编写，**所有补丁逻辑仍由官方原版 `betterwx.exe` 执行**——本程序只把勾选状态翻译成原版的非交互 CLI 命令，不修改任何微信文件，也不改动原项目源码。
 
 ## 功能
@@ -65,5 +67,3 @@ powershell -ExecutionPolicy Bypass -File scripts/build.ps1 -SkipDownload
 ├── .github/workflows/             # GitHub Actions 工作流
 └── .gitignore
 ```
-
-> 本项目由 **WorkBuddy + Hy4 flash** 制作。
